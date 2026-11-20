@@ -1,0 +1,15 @@
+Put the photos in this folder, named exactly (lowercase, .jpg):
+
+TEAM PORTRAITS (Company page, Leadership section)
+  team1.jpg   Akinlabi Taofeek Mobolaji (MD/CEO)
+  team2.jpg   Nauzo (CTO)
+  team3.jpg   Niyi Akere (COO)
+  team4.jpg   Akinade Adetunji (CMO)
+  Square-ish, at least 600 x 600 px, under 300 KB each.
+
+LARGE PHOTOS
+  team-photo.jpg   Company page, "Who we are" section (team or site photo)
+  site-photo.jpg   Home page, "About Netscope" section (field team at a tower site)
+  Landscape, about 1200 x 800 px, under 400 KB each.
+
+Until a photo is added, the site shows initials or a grey placeholder.

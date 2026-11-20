@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Netscope Concepts Nigeria Limited | Telecom Engineering &amp; Fibre Infrastructure</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20120%20120%22%20role=%22img%22%20aria-label=%22Netscope%20Concepts%20Nigeria%20Limited%22%3E%3Crect%20width=%22120%22%20height=%22120%22%20rx=%2226%22%20fill=%22%230B2347%22/%3E%3Cpolygon%20points=%2221.4,42.6%2037.4,42.6%2058.4,80.6%2058.4,42.6%2073.4,42.6%2073.4,102.6%2057.4,102.6%2036.4,64.6%2036.4,102.6%2021.4,102.6%22%20fill=%22%23FFFFFF%22/%3E%3Ccircle%20cx=%2273.4%22%20cy=%2242.6%22%20r=%225.5%22%20fill=%22%23F0914A%22/%3E%3Cpath%20d=%22M74.38%2028.63A14%2014%200%200%201%2087.37%2041.62%22%20fill=%22none%22%20stroke=%22%23F0914A%22%20stroke-width=%224.5%22%20stroke-linecap=%22round%22/%3E%3Cpath%20d=%22M75%2019.66A23%2023%200%200%201%2096.34%2041%22%20fill=%22none%22%20stroke=%22%23F0914A%22%20stroke-width=%224.5%22%20stroke-linecap=%22round%22/%3E%3C/svg%3E">
+<meta name="description" content="Netscope Concepts designs, builds and maintains transmission networks, cell sites and fibre infrastructure across Nigeria.">
+<meta name="theme-color" content="#0B2347">
+<meta name="color-scheme" content="light only">
+<meta property="og:title" content="Netscope Concepts Nigeria Limited">
+<meta property="og:description" content="Telecom engineering, turnkey site build, fibre and maintenance across Nigeria.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Netscope Concepts Nigeria Limited","url":"https://www.netscopeconcepts.com","email":"info@netscopeconcepts.com","telephone":"+2348187709677","address":{"@type":"PostalAddress","streetAddress":"10 Abiodun Shobajo Street, off Lateef Jakande Road, Agidingbi","addressLocality":"Ikeja","addressRegion":"Lagos","addressCountry":"NG"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--surface:#fff;--ink:#0B2347;--text:#4B5A76;--mute:#6B7892;--line:#E1E8F0;--red:#C3410D;--cyan:#F0914A;--dark:#0B2347;--dark2:#102D57;--onDark:#E8EEF8;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.65 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+h1,h2,h3{font-family:"IBM Plex Sans",Arial,sans-serif;color:var(--ink);margin:0;line-height:1.08;letter-spacing:-.01em}
+h1{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:800;font-stretch:108%}
+h2{font-size:clamp(1.8rem,3.6vw,2.6rem);font-weight:750;max-width:20ch}
+h3{font-size:1.2rem;font-weight:700}
+p{margin:0 0 1em;max-width:68ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.wrap{width:min(1160px,100% - 2.5rem);margin-inline:auto}
+section{padding:clamp(3.5rem,8vw,6rem) 0}
+.view{display:none}.view.on{display:block}
+.btn{display:inline-block;padding:.85rem 1.5rem;font:600 1rem "IBM Plex Sans",sans-serif;text-decoration:none;border:2px solid var(--red);background:var(--red);color:#fff;border-radius:3px;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;border-color:currentColor;color:inherit}
+.kicker{color:var(--red);font-weight:600;margin:0 0 .6rem}
+/* top bar + nav */
+.top{background:var(--dark);color:var(--onDark);font-size:.875rem;padding:.45rem 0}
+.top .wrap{display:flex;gap:1.5rem;justify-content:space-between;flex-wrap:wrap}
+.top a{text-decoration:none}.top a:hover{text-decoration:underline}
+header.nav{position:sticky;top:0;z-index:20;background:var(--surface);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;font:800 1.25rem "IBM Plex Sans",Arial,sans-serif;color:var(--ink);letter-spacing:-.01em}
+.brand small{display:block;font:500 .7rem "IBM Plex Sans",sans-serif;color:var(--mute);letter-spacing:.02em}
+nav{display:flex;align-items:center;gap:1.4rem}
+nav a:not(.btn){text-decoration:none;font-weight:500;color:var(--ink);padding:.3rem 0;border-bottom:3px solid transparent}
+nav a.act{border-color:var(--red)}
+nav .btn{padding:.55rem 1.1rem;font-size:.95rem}
+/* hero */
+.hero{background:var(--dark);color:var(--onDark);padding:clamp(3rem,7vw,5.5rem) 0;position:relative;overflow:hidden;
+background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:44px 44px}
+.hero h1{color:#fff}
+.hero .grid{display:grid;grid-template-columns:1.25fr .75fr;gap:2rem;align-items:center}
+.hero p.lead{font-size:1.2rem;color:#C4D5DC;max-width:52ch;margin:1.4rem 0 2rem}
+.hero .acts{display:flex;gap:.9rem;flex-wrap:wrap}
+.hero .btn.ghost{color:#fff}
+.tower{width:100%;max-width:380px;margin-inline:auto;display:block}
+.ring{transform-origin:180px 52px;animation:ping 3.6s ease-out infinite}
+.ring:nth-of-type(2){animation-delay:.5s}.ring:nth-of-type(3){animation-delay:1s}
+@keyframes ping{0%{opacity:.9;transform:scale(.4)}100%{opacity:0;transform:scale(1.6)}}
+.fib{stroke-dasharray:6 8;animation:flow 1.6s linear infinite}
+.beacon{animation:blink 1.8s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+.dish{animation:blink 3.6s ease-in-out infinite}
+@keyframes flow{to{stroke-dashoffset:-56}}
+@media (prefers-reduced-motion:reduce){.ring,.fib,.beacon,.dish{animation:none}.ring{opacity:.35}.pkt{display:none}html{scroll-behavior:auto}}
+/* stats */
+.stats{background:var(--surface);border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:1.6rem 1.2rem;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat b{display:block;font:800 2.3rem/1 "IBM Plex Sans",Arial,sans-serif;color:var(--ink)}
+.stat span{color:var(--mute);font-size:.95rem}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:2.5rem}
+.svc article{background:var(--surface);padding:1.8rem}
+.svc svg{width:34px;height:34px;stroke:var(--red);fill:none;stroke-width:1.8;margin-bottom:1rem}
+.svc p{margin:.5rem 0 0;color:var(--text);font-size:1rem}
+/* fibre band */
+.fibre{background:var(--dark2);color:var(--onDark)}
+.fibre h2{color:#fff}
+.fibre .two{display:grid;grid-template-columns:1fr 1.1fr;gap:3rem;align-items:start}
+.steps{list-style:none;margin:0;padding:0;border-left:2px solid var(--cyan)}
+.steps li{padding:0 0 1.4rem 1.6rem;position:relative}
+.steps li::before{content:"";position:absolute;left:-7px;top:.55rem;width:12px;height:12px;border-radius:50%;background:var(--cyan)}
+.steps b{font:700 1.15rem "IBM Plex Sans",Arial,sans-serif;color:#fff;display:block}
+.steps span{color:#B9CCD4}
+/* clients */
+.clients{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.8rem}
+.clients span{border:1px solid var(--line);background:var(--surface);padding:.6rem 1.1rem;font:600 1rem "IBM Plex Sans",Arial,sans-serif;color:var(--ink);border-radius:3px}
+.cta{background:var(--red);color:#fff;text-align:center;padding:3.2rem 0}
+.cta h2{color:#fff;margin:0 auto 1.2rem;max-width:24ch}
+.cta .btn{background:#fff;color:#8E2414;border-color:#fff}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:.7rem 1rem;z-index:50}.skip:focus{left:.5rem;top:.5rem}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;margin-top:2.2rem}
+.why>div{border-top:3px solid var(--red);padding-top:1rem}.why h3{margin-bottom:.5rem}.why p{font-size:1rem;margin:0}
+.fibre .ticks li{border-color:#2A4B59;color:#D3E1E7}.fibre .ticks b{color:#fff}
+/* company */
+.pagehead{background:var(--dark);color:var(--onDark);padding:clamp(3rem,7vw,5rem) 0;border-bottom:6px solid var(--red)}
+.pagehead h1{color:#fff;max-width:18ch;font-size:clamp(2.2rem,5vw,3.6rem)}
+.pagehead p{color:#C4D5DC;font-size:1.15rem;margin:1.2rem 0 0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.ticks{list-style:none;padding:0;margin:0 0 1em}
+.ticks li{padding:.5rem 0 .5rem 1.6rem;position:relative;border-bottom:1px solid var(--line)}
+.ticks li::before{content:"";position:absolute;left:0;top:1.05rem;width:.7rem;height:.7rem;background:var(--red)}
+.vm{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin:2.5rem 0}
+.vm div{background:var(--surface);border-top:4px solid var(--cyan);padding:1.8rem}
+.vm div:last-child{border-color:var(--red)}
+.first{display:grid;grid-template-columns:repeat(5,1fr);gap:.8rem}
+.first div{background:var(--dark);color:#fff;padding:1.2rem 1rem;border-radius:3px}
+.first b{display:block;font:800 2rem/1 "IBM Plex Sans",Arial,sans-serif;color:var(--cyan)}
+.first span{font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.chips span{background:var(--surface);border:1px solid var(--line);padding:.35rem .8rem;border-radius:99px;font-size:.95rem}
+.tbl{width:100%;border-collapse:collapse;background:var(--surface);font-size:.97rem;margin:1rem 0 2.5rem}
+.tbl caption{text-align:left;font:700 1.15rem "IBM Plex Sans",Arial,sans-serif;color:var(--ink);padding:.4rem 0 .6rem}
+.tbl th,.tbl td{text-align:left;padding:.75rem 1rem;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{background:var(--dark);color:#fff;font-weight:600}
+.scroll{overflow-x:auto}
+.team{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;margin-top:2.2rem}
+.person{display:flex;gap:1.2rem;background:var(--surface);padding:1.6rem;border:1px solid var(--line)}
+.av{flex:none;overflow:hidden;width:88px;height:88px;border-radius:12px;background:var(--dark);color:#fff;display:grid;place-items:center;font:800 1.3rem "IBM Plex Sans",Arial,sans-serif;border:3px solid var(--red)}
+.av img{width:100%;height:100%;object-fit:cover;display:block}.person h3{margin-bottom:.1rem}.person em{display:block;color:var(--red);font-style:normal;font-weight:600;margin-bottom:.6rem}
+.person p{font-size:.97rem;margin:0}
+.ph{background:repeating-linear-gradient(45deg,var(--surface),var(--surface) 12px,var(--bg) 12px,var(--bg) 24px);border:2px dashed var(--line);display:grid;place-items:center;min-height:240px;color:var(--mute);text-align:center;padding:1rem}
+/* contact */
+.contact{background:var(--dark);color:var(--onDark)}
+.contact h2{color:#fff}
+.contact .two{display:grid;grid-template-columns:.9fr 1.1fr;gap:3rem;margin-top:2rem}
+.contact dl{margin:0}.contact dt{color:var(--cyan);font-weight:600;margin-top:1.2rem}.contact dd{margin:.2rem 0 0}
+.contact a{color:#fff}
+form{display:grid;gap:1rem}
+label{display:grid;gap:.35rem;font-weight:500}
+input,select,textarea{font:inherit;padding:.75rem .9rem;border:1px solid #3A5280;background:#0A1D26;color:#fff;border-radius:3px;width:100%}
+textarea{min-height:120px;resize:vertical}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.note{font-size:.9rem;color:#9DB4BE;margin:0}
+footer{background:var(--dark);color:#9DB4BE;border-top:1px solid #1E3E4C;padding:1.6rem 0;font-size:.9rem}
+footer .foot{display:grid;grid-template-columns:1.5fr 1fr 1.3fr 1.3fr;gap:2rem;padding-bottom:1.6rem;border-bottom:1px solid #1E3E4C;margin-bottom:1.2rem}
+footer h4{margin:0 0 .7rem;color:#fff;font:700 1rem "IBM Plex Sans",Arial,sans-serif}
+footer ul{list-style:none;margin:0;padding:0}footer li{padding:.18rem 0}
+footer .sub{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+footer a:hover{color:#fff;text-decoration:underline}
+footer a{text-decoration:none}
+@media (max-width:860px){
+.hero .grid,.fibre .two,.split,.contact .two,.vm,.team{grid-template-columns:1fr}
+.why,footer .foot{grid-template-columns:1fr 1fr}
+.tower{max-width:240px}
+.svc{grid-template-columns:1fr 1fr}.stats .wrap{grid-template-columns:1fr 1fr}
+.stat:nth-child(3){border-left:0;padding-left:0}.first{grid-template-columns:1fr 1fr}
+.top .wrap span:last-child{display:none}}
+@media (max-width:560px){.svc,.row,.why,footer .foot{grid-template-columns:1fr}.brand small{display:none}nav{gap:.8rem}nav .btn{padding:.5rem .8rem}.person{flex-direction:column}}
+
+/* blue theme refinements, marquee, credit */
+.hero{background-image:radial-gradient(60% 90% at 88% 15%,rgba(60,110,190,.28),transparent 70%),linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:auto,44px 44px,44px 44px}
+.pagehead{background-image:radial-gradient(50% 120% at 90% 0,rgba(60,110,190,.25),transparent 70%)}
+.stats{box-shadow:0 8px 24px -16px rgba(14,36,49,.35);position:relative}
+header.nav{box-shadow:0 1px 0 var(--line),0 6px 18px -14px rgba(14,36,49,.4)}
+.by{display:flex;align-items:center;gap:.7rem}.by{color:#9DB4BE}.by img{height:36px;width:auto;display:block;background:#fff;padding:5px 10px;border-radius:4px}
+.marq{overflow:hidden;margin-top:2rem;padding:.3rem 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mtrack{display:flex;gap:1rem;width:max-content;animation:marq 38s linear infinite}
+.marq:hover .mtrack{animation-play-state:paused}
+.mtrack span{flex:none;display:grid;place-items:center;height:68px;min-width:190px;padding:0 1.6rem;border:1px solid var(--line);background:var(--surface);font:700 1.1rem "IBM Plex Sans",Arial,sans-serif;color:var(--ink);border-radius:3px;white-space:nowrap}
+@keyframes marq{to{transform:translateX(calc(-50% - .5rem))}}
+@media (prefers-reduced-motion:reduce){.mtrack{animation:none}.mtrack .d{display:none}.marq{overflow-x:auto;-webkit-mask-image:none;mask-image:none}}
+
+/* NETSCOPE palette: navy + burnt orange */
+header.nav{background:#08182F;border-bottom:1px solid rgba(255,255,255,.08);box-shadow:none}
+.top{background:#050F1E;color:#C9D3E6}
+.brand{color:#fff;letter-spacing:.05em;font-size:1.05rem}.brand small{color:#9FB0CE;font-size:.6rem;letter-spacing:.14em;margin-top:2px}
+.nc{display:grid;place-items:center;width:38px;height:38px;border-radius:8px;background:var(--red);color:#fff;font:700 .9rem "IBM Plex Sans",sans-serif;letter-spacing:0}
+nav a:not(.btn){color:#C9D3E6;font-size:.95rem}nav a.act{color:#fff}
+.btn{border-radius:6px}
+.kicker{text-transform:uppercase;letter-spacing:.14em;font-size:.76rem;font-weight:700}
+.hero .kicker{color:var(--cyan)}
+.stats{background:var(--dark);border:0;box-shadow:none}
+.stats .wrap{grid-template-columns:repeat(5,1fr);border-top:1px solid rgba(255,255,255,.12)}
+.stat{border-color:rgba(255,255,255,.12)}.stat b{color:#fff}.stat span{color:#B9C6DD}
+.split h2{max-width:none}
+.ph{background:#E1E8F0;border:2px dashed #9FB0CE;border-radius:12px}
+.aboutimg{position:relative;align-self:start}.aboutimg .ph{min-height:380px}
+.badge{position:absolute;right:-14px;bottom:-22px;background:var(--dark);color:#fff;padding:1rem 1.3rem;border-radius:8px;max-width:190px;font-size:.85rem;line-height:1.35}
+.badge b{display:block;color:var(--cyan);font-size:2rem;line-height:1.1}
+.qt{background:#F1F4F9;border-radius:8px;padding:1.2rem 1.4rem;font-style:italic;font-weight:600;color:var(--ink);margin-top:1.5rem}
+.svc{gap:1.25rem;background:none;border:0}.svc article{border:1px solid var(--line);border-radius:8px}
+.svc .hd{display:flex;justify-content:space-between;align-items:flex-start}.svc .num{color:var(--red);font-weight:700;font-size:.9rem}
+.bl{margin:1rem 0 0;padding-left:1.1rem;font-size:.95rem}.bl li{margin:.3rem 0}
+.equip{background:#E9EEF6;border-radius:8px;padding:1.4rem 1.6rem;margin-top:1.5rem}.equip .kicker{margin:0}
+.whyband{background:var(--dark);color:var(--onDark)}.whyband h2{color:#fff}.whyband .kicker{color:var(--cyan)}.whyband .lede{color:#B9C6DD}
+.why>div{background:var(--dark2);border:1px solid #1E3F70;border-radius:8px;padding:1.4rem}
+.why .n{display:block;color:var(--cyan);font-weight:700;font-size:.85rem;margin-bottom:.7rem}.why h3{color:#fff;font-size:1.05rem}.why p{color:#B9C6DD}
+.fibre{background:var(--bg);color:var(--text)}.fibre h2{color:var(--ink)}.fibre p{color:var(--text)!important}.fibre .kicker{color:var(--red)!important}
+.steps b,.fibre .ticks b{color:var(--ink)}.steps span,.fibre .ticks li{color:var(--text)}.fibre .ticks li{border-color:var(--line)}
+.commit{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;margin:2rem 0 3rem}
+.commit div,.vm div{background:#fff;border:1px solid var(--line);border-radius:8px}.vm div:last-child{border-color:var(--line)}
+.commit div{padding:1.4rem}.commit h3{font-size:1.05rem;margin-bottom:.5rem}.commit p{font-size:.95rem;margin:0}
+.first div{border-radius:8px}.person{border-radius:8px}.mtrack span{border-radius:8px}
+.cta{background:var(--dark2)}.cta .btn{background:var(--red);border-color:var(--red);color:#fff}
+.contact{background:#fff;color:var(--text);border-top:1px solid var(--line)}.contact h2{color:var(--ink)}.contact dt{color:var(--red)}.contact a{color:var(--ink)}
+input,select,textarea{background:#fff;color:var(--ink);border:1px solid #CBD5E4;border-radius:6px}
+.note{color:var(--mute)}
+footer{background:#08182F}footer .foot{border-color:#1B2F4D}
+@media (max-width:860px){.commit{grid-template-columns:1fr 1fr}.stats .wrap{grid-template-columns:1fr 1fr}.badge{right:8px}}
+@media (max-width:560px){.commit{grid-template-columns:1fr}}
+@media (max-width:560px){.nav .wrap{gap:.5rem}.brand{font-size:.92rem;gap:.5rem}.nc{width:32px;height:32px}nav{gap:.65rem}nav a:not(.btn){font-size:.84rem}nav .btn{padding:.45rem .65rem;font-size:.8rem}.stat{min-width:0;padding:1.1rem .7rem}.stat b{font-size:1.65rem}.stat span{font-size:.85rem}.hero h1{font-size:2.15rem}}
+html,body{background:#fff;color-scheme:light}
+.lg{display:block;height:50px;width:192.7px}
+.lgf{height:58px;width:223.6px;margin-bottom:.9rem}
+@media (max-width:560px){.lg{height:30px;width:115.6px}.lgf{height:48px;width:185.0px}}
+@media (max-width:860px){.stat{border-left:0;border-top:1px solid rgba(255,255,255,.12);padding:1.1rem .8rem 1.1rem 0}.stat:nth-child(even){border-left:1px solid rgba(255,255,255,.12);padding-left:1rem}.stat:nth-child(-n+2){border-top:0}.stat:last-child{grid-column:1/-1}}
+@media (max-width:560px){.hx{display:none}.top{font-size:.8rem}.top .wrap{justify-content:center}.hero .kicker{letter-spacing:.1em;font-size:.7rem}.hero .acts .btn{flex:1 1 100%;text-align:center}.aboutimg .ph{min-height:240px}.badge{right:6px;bottom:-18px}nav .btn{padding:.45rem .85rem}}
+@media (max-width:360px){.lg{height:26px;width:94px}.nav .wrap{gap:.3rem}nav{gap:.5rem}nav a:not(.btn){font-size:.78rem}nav .btn{padding:.4rem .65rem;font-size:.76rem}}
+.contact dd,.contact dt,.contact a,footer li{overflow-wrap:anywhere}
+.av{position:relative}.av img{position:absolute;inset:0}
+.ph{position:relative;overflow:hidden}.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.ph.has{border:0;background:none}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="lg" viewBox="-10 -1 404.73 105"><polygon points="0,34 16,34 37,72 37,34 52,34 52,94 36,94 15,56 15,94 0,94" fill="#FFFFFF"/><circle cx="52" cy="34" r="5.5" fill="#F0914A"/><path d="M52.98 20.03A14 14 0 0 1 65.97 33.02" fill="none" stroke="#F0914A" stroke-width="4.5" stroke-linecap="round"/><path d="M53.6 11.06A23 23 0 0 1 74.94 32.4" fill="none" stroke="#F0914A" stroke-width="4.5" stroke-linecap="round"/><path d="M107.79 54.03 104.14 46.41H103.98V72H96.19V34H105.23L115.63 51.97L119.28 59.59H119.44V34H127.22V72H118.19Z M137.24 72V34H163.1V41.35H145.52V49.13H160.6V56.43H145.52V64.65H163.1V72Z M187.76 41.35V72H179.49V41.35H169.2V34H198.05V41.35Z M217.65 72.65Q212.64 72.65 209.16 70.94Q205.67 69.22 203.22 66.5L208.67 61Q212.53 65.36 218.19 65.36Q221.24 65.36 222.71 64.11Q224.18 62.85 224.18 60.79Q224.18 59.21 223.31 58.14Q222.44 57.08 219.77 56.7L216.02 56.21Q209.97 55.45 207.17 52.56Q204.37 49.68 204.37 44.89Q204.37 42.33 205.35 40.21Q206.33 38.08 208.15 36.56Q209.97 35.03 212.61 34.19Q215.26 33.35 218.63 33.35Q222.93 33.35 226.2 34.71Q229.46 36.07 231.81 38.68L226.31 44.23Q224.95 42.66 223.01 41.65Q221.08 40.64 218.14 40.64Q215.36 40.64 214 41.62Q212.64 42.6 212.64 44.34Q212.64 46.3 213.7 47.17Q214.77 48.05 217.16 48.43L220.92 49.03Q226.8 49.95 229.63 52.65Q232.46 55.34 232.46 60.3Q232.46 63.02 231.48 65.3Q230.5 67.59 228.62 69.22Q226.74 70.86 223.97 71.76Q221.19 72.65 217.65 72.65Z M256.3 72.65Q252.44 72.65 249.34 71.43Q246.23 70.2 244.05 67.78Q241.88 65.36 240.68 61.74Q239.48 58.12 239.48 53.27Q239.48 48.48 240.68 44.75Q241.88 41.02 244.05 38.49Q246.23 35.96 249.34 34.65Q252.44 33.35 256.3 33.35Q261.58 33.35 265.01 35.5Q268.44 37.65 270.51 42.28L263.38 45.98Q262.62 43.58 261.01 42.14Q259.41 40.7 256.3 40.7Q252.66 40.7 250.45 43.06Q248.25 45.43 248.25 49.95V56.05Q248.25 60.57 250.45 62.94Q252.66 65.3 256.3 65.3Q259.35 65.3 261.18 63.64Q263 61.98 263.87 59.64L270.62 63.56Q268.5 67.92 265.04 70.29Q261.58 72.65 256.3 72.65Z M293.27 72.65Q289.51 72.65 286.41 71.4Q283.31 70.15 281.13 67.67Q278.95 65.19 277.75 61.52Q276.56 57.85 276.56 53Q276.56 48.15 277.75 44.48Q278.95 40.81 281.13 38.33Q283.31 35.85 286.41 34.6Q289.51 33.35 293.27 33.35Q297.03 33.35 300.13 34.6Q303.23 35.85 305.41 38.33Q307.59 40.81 308.79 44.48Q309.98 48.15 309.98 53Q309.98 57.85 308.79 61.52Q307.59 65.19 305.41 67.67Q303.23 70.15 300.13 71.4Q297.03 72.65 293.27 72.65ZM293.27 65.3Q297.03 65.3 299.12 62.85Q301.22 60.4 301.22 55.83V50.17Q301.22 45.6 299.12 43.15Q297.03 40.7 293.27 40.7Q289.51 40.7 287.42 43.15Q285.32 45.6 285.32 50.17V55.83Q285.32 60.4 287.42 62.85Q289.51 65.3 293.27 65.3Z M318.53 72V34H336.5Q339.16 34 341.29 34.9Q343.41 35.8 344.91 37.38Q346.4 38.95 347.22 41.21Q348.04 43.47 348.04 46.14Q348.04 48.86 347.22 51.09Q346.4 53.33 344.91 54.91Q343.41 56.48 341.29 57.38Q339.16 58.28 336.5 58.28H326.81V72ZM326.81 51.09H335.52Q337.37 51.09 338.43 50.14Q339.49 49.19 339.49 47.34V44.94Q339.49 43.09 338.43 42.14Q337.37 41.19 335.52 41.19H326.81Z M355.88 72V34H381.74V41.35H364.15V49.13H379.23V56.43H364.15V64.65H381.74V72Z" fill="#FFFFFF"/><path d="M97.06 94.17Q96.07 94.17 95.27 93.85Q94.48 93.53 93.91 92.88Q93.35 92.24 93.05 91.29Q92.74 90.33 92.74 89.07Q92.74 87.81 93.05 86.83Q93.35 85.85 93.91 85.18Q94.48 84.52 95.27 84.17Q96.07 83.83 97.06 83.83Q98.4 83.83 99.29 84.4Q100.18 84.97 100.71 86.13L99.09 86.99Q98.88 86.32 98.39 85.91Q97.9 85.5 97.06 85.5Q96 85.5 95.37 86.22Q94.75 86.94 94.75 88.23V89.8Q94.75 91.11 95.37 91.8Q96 92.5 97.06 92.5Q97.9 92.5 98.44 92.04Q98.98 91.58 99.22 90.91L100.75 91.81Q100.21 92.93 99.31 93.55Q98.4 94.17 97.06 94.17Z M110.38 94.17Q109.39 94.17 108.59 93.84Q107.78 93.51 107.22 92.85Q106.65 92.19 106.34 91.23Q106.02 90.28 106.02 89Q106.02 87.74 106.34 86.77Q106.65 85.81 107.22 85.15Q107.78 84.49 108.59 84.16Q109.39 83.83 110.38 83.83Q111.37 83.83 112.17 84.16Q112.97 84.49 113.54 85.15Q114.12 85.81 114.42 86.77Q114.73 87.74 114.73 89Q114.73 90.28 114.42 91.23Q114.12 92.19 113.54 92.85Q112.97 93.51 112.17 93.84Q111.37 94.17 110.38 94.17ZM110.38 92.5Q111.45 92.5 112.09 91.78Q112.73 91.06 112.73 89.77V88.23Q112.73 86.94 112.09 86.22Q111.45 85.5 110.38 85.5Q109.3 85.5 108.67 86.22Q108.03 86.94 108.03 88.23V89.77Q108.03 91.06 108.67 91.78Q109.3 92.5 110.38 92.5Z M123.6 88.87 122.57 86.79H122.52V94H120.73V84H122.81L125.82 89.13L126.85 91.21H126.89V84H128.68V94H126.61Z M138.99 94.17Q138.01 94.17 137.21 93.85Q136.41 93.53 135.85 92.88Q135.28 92.24 134.98 91.29Q134.68 90.33 134.68 89.07Q134.68 87.81 134.98 86.83Q135.28 85.85 135.85 85.18Q136.41 84.52 137.21 84.17Q138.01 83.83 138.99 83.83Q140.34 83.83 141.23 84.4Q142.12 84.97 142.65 86.13L141.03 86.99Q140.81 86.32 140.33 85.91Q139.84 85.5 138.99 85.5Q137.93 85.5 137.31 86.22Q136.69 86.94 136.69 88.23V89.8Q136.69 91.11 137.31 91.8Q137.93 92.5 138.99 92.5Q139.84 92.5 140.38 92.04Q140.91 91.58 141.16 90.91L142.69 91.81Q142.15 92.93 141.24 93.55Q140.34 94.17 138.99 94.17Z M148.39 94V84H154.98V85.68H150.28V88.1H154.43V89.77H150.28V92.32H154.98V94Z M161.06 94V84H165.56Q166.25 84 166.8 84.22Q167.35 84.44 167.74 84.85Q168.13 85.26 168.33 85.83Q168.53 86.41 168.53 87.09Q168.53 87.8 168.33 88.36Q168.13 88.93 167.74 89.34Q167.35 89.74 166.8 89.97Q166.25 90.19 165.56 90.19H162.95V94ZM162.95 88.56H165.39Q165.93 88.56 166.25 88.26Q166.56 87.97 166.56 87.42V86.77Q166.56 86.22 166.25 85.93Q165.93 85.65 165.39 85.65H162.95Z M178.25 85.68V94H176.36V85.68H173.52V84H181.09V85.68Z M189.82 94.17Q188.53 94.17 187.64 93.71Q186.74 93.26 186.1 92.51L187.37 91.28Q187.89 91.88 188.53 92.19Q189.16 92.51 189.94 92.51Q190.81 92.51 191.26 92.13Q191.7 91.75 191.7 91.11Q191.7 90.6 191.41 90.29Q191.13 89.97 190.34 89.83L189.39 89.69Q186.4 89.21 186.4 86.78Q186.4 86.11 186.65 85.56Q186.9 85.02 187.37 84.63Q187.85 84.24 188.51 84.04Q189.18 83.83 190.02 83.83Q191.16 83.83 192 84.2Q192.85 84.57 193.45 85.3L192.16 86.52Q191.79 86.06 191.26 85.78Q190.73 85.49 189.92 85.49Q189.11 85.49 188.7 85.8Q188.29 86.11 188.29 86.66Q188.29 87.24 188.62 87.51Q188.95 87.78 189.68 87.91L190.61 88.08Q192.13 88.36 192.85 89.05Q193.58 89.74 193.58 90.99Q193.58 91.71 193.33 92.29Q193.08 92.87 192.6 93.29Q192.12 93.71 191.42 93.94Q190.73 94.17 189.82 94.17Z M209.87 88.87 208.84 86.79H208.8V94H207.01V84H209.08L212.09 89.13L213.12 91.21H213.17V84H214.96V94H212.88Z M220.97 94V92.48H222.29V85.52H220.97V84H225.51V85.52H224.18V92.48H225.51V94Z M237.9 92.45H237.84Q237.72 93.18 237.03 93.68Q236.35 94.17 235.22 94.17Q234.33 94.17 233.58 93.84Q232.83 93.51 232.28 92.86Q231.73 92.21 231.41 91.25Q231.1 90.29 231.1 89.03Q231.1 87.77 231.42 86.8Q231.74 85.83 232.33 85.17Q232.92 84.52 233.73 84.17Q234.55 83.83 235.55 83.83Q236.9 83.83 237.84 84.42Q238.79 85 239.33 86.11L237.8 87.01Q237.53 86.36 236.99 85.93Q236.45 85.5 235.55 85.5Q234.43 85.5 233.77 86.18Q233.1 86.87 233.1 88.2V89.8Q233.1 91.12 233.78 91.81Q234.45 92.5 235.58 92.5Q236.02 92.5 236.41 92.39Q236.8 92.28 237.09 92.07Q237.37 91.85 237.54 91.54Q237.72 91.22 237.72 90.79V90.15H235.75V88.56H239.53V94H237.9Z M245.81 94V84H252.4V85.68H247.7V88.1H251.85V89.77H247.7V92.32H252.4V94Z M260.37 94H258.48V84H262.99Q263.68 84 264.23 84.21Q264.77 84.43 265.15 84.84Q265.53 85.25 265.74 85.82Q265.95 86.39 265.95 87.09Q265.95 88.13 265.48 88.87Q265.01 89.62 264.08 89.93L266.13 94H264.03L262.16 90.15H260.37ZM262.81 88.56Q263.35 88.56 263.67 88.26Q263.98 87.97 263.98 87.42V86.77Q263.98 86.22 263.67 85.93Q263.35 85.65 262.81 85.65H260.37V88.56Z M271.66 94V92.48H272.98V85.52H271.66V84H276.2V85.52H274.87V92.48H276.2V94Z M288.4 94 287.6 91.45H284.05L283.26 94H281.34L284.69 84H287.04L290.36 94ZM285.85 85.72H285.78L284.5 89.83H287.14Z M303.38 94V84H305.27V92.32H309.21V94Z M314.51 94V92.48H315.83V85.52H314.51V84H319.05V85.52H317.72V92.48H319.05V94Z M332.61 86.82H332.55L331.78 88.41L329.73 92.19L327.68 88.41L326.91 86.82H326.85V94H325.06V84H327.2L329.76 88.89H329.82L332.35 84H334.4V94H332.61Z M340.42 94V92.48H341.73V85.52H340.42V84H344.96V85.52H343.63V92.48H344.96V94Z M354.9 85.68V94H353.01V85.68H350.17V84H357.73V85.68Z M363.36 94V84H369.95V85.68H365.25V88.1H369.41V89.77H365.25V92.32H369.95V94Z M376.03 84H379.67Q380.65 84 381.44 84.32Q382.24 84.63 382.8 85.25Q383.37 85.88 383.68 86.82Q383.99 87.75 383.99 89Q383.99 90.25 383.68 91.18Q383.37 92.12 382.8 92.75Q382.24 93.37 381.44 93.68Q380.65 94 379.67 94H376.03ZM379.67 92.32Q380.73 92.32 381.36 91.7Q381.98 91.08 381.98 89.79V88.21Q381.98 86.92 381.36 86.3Q380.73 85.68 379.67 85.68H377.93V92.32Z" fill="#C9D5EA"/></symbol></svg>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top"><div class="wrap"><span><span class="hx">Lagos, Nigeria &nbsp;|&nbsp; </span><a href="tel:+2348187709677">0818 770 9677</a> &nbsp;|&nbsp; <a href="mailto:info@netscopeconcepts.com">info@netscopeconcepts.com</a></span><span>Survey. Design. Build. Maintain.</span></div></div>
+<header class="nav"><div class="wrap">
+<a class="brand" href="#home" aria-label="Netscope Concepts Nigeria Limited, home"><svg class="lg" viewBox="-10 -1 404.73 105" role="img" aria-label="Netscope Concepts Nigeria Limited"><use href="#lg"/></svg></a>
+<nav aria-label="Main"><a href="#home" data-v="home">Home</a><a href="#company" data-v="company">Company</a><a class="btn" href="#contact"><span class="hx">Request a </span>Quote</a></nav>
+</div></header>
+
+<main id="main">
+<!-- ============ PAGE 1: HOME ============ -->
+<div class="view" id="v-home">
+<div class="hero"><div class="wrap grid">
+<div>
+<p class="kicker">Telecom · Engineering · Site Build · Maintenance</p>
+<h1>Telecom networks, built to stay up.</h1>
+<p class="lead">Netscope designs, builds and maintains transmission networks, cell sites and fibre infrastructure for operators, equipment vendors, banks and government across Nigeria.</p>
+<div class="acts"><a class="btn" href="#contact">Request a Quote</a><a class="btn ghost" href="#company">About the company</a></div>
+</div>
+<svg class="tower" viewBox="0 0 360 470" role="img" aria-label="Illustration of a red and white telecom tower with microwave dishes and a fibre line"><g id="lat"></g>
+<circle class="ring" cx="180" cy="52" r="40" fill="none" stroke="#F0914A" stroke-width="2"/><circle class="ring" cx="180" cy="52" r="40" fill="none" stroke="#F0914A" stroke-width="2"/><circle class="ring" cx="180" cy="52" r="40" fill="none" stroke="#F0914A" stroke-width="2"/>
+<circle class="beacon" cx="180" cy="52" r="6" fill="#E8541E"/>
+<path d="M0 445H360" stroke="#3A5280" stroke-width="2"/>
+<path class="fib" d="M180 452C230 452 250 462 360 462" fill="none" stroke="#9FB4D6" stroke-width="3"/><circle cx="180" cy="452" r="5" fill="#9FB4D6"/><circle class="pkt" r="4" fill="#fff"><animateMotion dur="2.6s" repeatCount="indefinite" path="M180 452C230 452 250 462 360 462"/></circle></svg>
+</div></div>
+<div class="stats"><div class="wrap">
+<div class="stat"><b>16+</b><span>years of combined team experience</span></div>
+<div class="stat"><b>26</b><span>turnkey GSM site builds delivered</span></div>
+<div class="stat"><b>45–70 m</b><span>turnkey towers built</span></div>
+<div class="stat"><b>24/7/365</b><span>emergency response maintenance</span></div>
+<div class="stat"><b>Nationwide</b><span>delivery across Nigeria</span></div>
+</div></div>
+
+<section><div class="wrap split">
+<div class="aboutimg"><div class="ph"><img src="picture/site-photo.jpg" alt="Netscope field team at a tower site" onerror="this.remove()" onload="this.parentNode.classList.add('has')">Netscope field team at a tower site</div><div class="badge"><b>16+</b><span>Years of combined team experience</span></div></div>
+<div><p class="kicker">About Netscope</p><h2>A telecom engineering partner built for delivery</h2>
+<p style="margin-top:1.2rem">Netscope Concepts Nigeria Limited is active in the design, engineering, implementation, and operation and maintenance of telecommunications transmission networks. We serve GSM and CDMA operators, government and oil and gas clients across Nigeria.</p>
+<p>Our work spans long- and short-haul microwave installation, BTS and RF commissioning, turnkey cell site builds, fibre optics and site maintenance, delivered by a team with over 16 years of combined experience.</p>
+<p class="qt">A client-first attitude, honesty, value and professionalism on every project.</p></div>
+</div></section>
+<section style="background:#F9FAFC"><div class="wrap">
+<p class="kicker">What we do</p>
+<h2>One partner for the whole network.</h2><p style="margin-top:1rem">End-to-end telecommunications infrastructure services, from network design to long-term site maintenance, delivered individually or as a complete turnkey solution.</p>
+<div class="svc">
+<article><div class="hd"><svg viewBox="0 0 32 32"><path d="M4 26l8-14 6 9 4-6 6 11z"/><circle cx="24" cy="7" r="3"/></svg><span class="num">01</span></div><h3>Network Design &amp; Engineering</h3><p>Desktop feasibility studies, radio path analysis, propagation prediction and coverage planning for microwave, GSM, CDMA and fixed wireless.</p><ul class="bl"><li>Desktop and feasibility studies</li><li>LOS surveys and radio path analysis</li><li>Propagation prediction to ITU models</li><li>GSM, CDMA and fixed wireless coverage planning</li><li>Mobile network design and planning</li></ul></article>
+<article><div class="hd"><svg viewBox="0 0 32 32"><path d="M16 3v26M9 29l7-26 7 26M11 21h10M13 13h6"/></svg><span class="num">02</span></div><h3>Turnkey Site Build</h3><p>Civil works, 45 to 70 m towers, shelters, earthing, AC/DC power and alarm systems, delivered as a single package.</p><ul class="bl"><li>GSM and CDMA cell site design and build</li><li>Civil works and site piling</li><li>Earthing installation and testing</li><li>Shelter, AC/DC power and site alarms</li><li>Towers from 45 m to 70 m</li></ul></article>
+<article><div class="hd"><svg viewBox="0 0 32 32"><path d="M6 24a14 14 0 0 1 0-16M26 8a14 14 0 0 1 0 16M11 20a7 7 0 0 1 0-8M21 12a7 7 0 0 1 0 8"/><circle cx="16" cy="16" r="2"/></svg><span class="num">03</span></div><h3>Microwave, BTS &amp; Wireless</h3><p>Line-of-sight surveys, long and short haul microwave, BTS and RF installation and commissioning.</p><ul class="bl"><li>Long- and short-haul microwave installation</li><li>BTS and RF commissioning, indoor and outdoor</li><li>Fixed Wireless Access, licensed and unlicensed</li><li>Cellular backhauling and data trunking</li><li>VSAT, broadband and DTH TV broadcasting</li></ul></article>
+<article><div class="hd"><svg viewBox="0 0 32 32"><path d="M3 20c6 0 6-8 13-8s7 8 13 8"/><circle cx="3" cy="20" r="2"/><circle cx="29" cy="20" r="2"/></svg><span class="num">04</span></div><h3>Fibre Optics</h3><p>Outside plant and premise cabling, splicing, long-distance routes, FTTH and emergency restoration by certified engineers.</p><ul class="bl"><li>Network design from concept to working model</li><li>Premises and outside-plant installation</li><li>Splicing: single-mode, multi-mode and ribbon</li><li>Maintenance, repairs and emergency restoration</li><li>Fibre optic training courses</li></ul></article>
+<article><div class="hd"><svg viewBox="0 0 32 32"><path d="M18 3L8 18h7l-2 11 11-16h-7z"/></svg><span class="num">05</span></div><h3>Site Maintenance &amp; Power</h3><p>Planned preventive maintenance, generator and AMF servicing, diesel supply management and site security.</p><ul class="bl"><li>Planned preventive maintenance and 24/7/365 emergency response</li><li>Site security, cleaning, shelter and air-conditioning</li><li>Generator, AMF and AVR servicing</li><li>Diesel supply management and fuel monitoring</li><li>Maintenance logs kept at every site</li></ul></article>
+<article><div class="hd"><svg viewBox="0 0 32 32"><rect x="4" y="8" width="24" height="18" rx="2"/><path d="M11 8V5h10v3M4 16h24"/></svg><span class="num">06</span></div><h3>Procurement &amp; Project Management</h3><p>Local and imported equipment sourcing, installation, contractor management and strict schedule control.</p><ul class="bl"><li>Local and imported equipment, with installation</li><li>Strategic project and contractor management</li><li>Data centre site preparation: access control, raised floors, fire alarms</li></ul></article>
+</div><div class="equip"><p class="kicker">Equipment we install and integrate</p><div class="chips"><span>Harris Stratex</span><span>NERA</span><span>Alcatel-Lucent</span><span>Ericsson</span><span>Huawei</span><span>Nokia Siemens Networks</span></div></div></div></section>
+
+<section class="whyband"><div class="wrap">
+<p class="kicker">Why Netscope</p><h2>Engineers who see the whole network.</h2><p class="lede" style="margin-top:1rem">Operators and enterprises choose Netscope for one accountable partner across design, build, commissioning and maintenance.</p>
+<div class="why">
+<div><span class="n">01</span><h3>The whole network</h3><p>From fibre and microwave to towers and power, one team takes responsibility at every handover.</p></div>
+<div><span class="n">02</span><h3>Proven site-build record</h3><p>26 turnkey GSM site builds with towers from 45 to 70 m, delivered through Harris Stratex and Alcatel-Lucent for Airtel, EMTS and Celtel.</p></div>
+<div><span class="n">03</span><h3>Multi-vendor equipment experience</h3><p>Installation and integration of Harris Stratex, NERA, Alcatel-Lucent, Ericsson, Huawei and Nokia Siemens Networks equipment.</p></div>
+<div><span class="n">04</span><h3>We stay after the build</h3><p>Planned preventive maintenance and round-the-clock emergency response keep sites available.</p></div>
+<div><span class="n">05</span><h3>Certified fibre team</h3><p>ETA FOI certified engineers handle design, splicing, testing and emergency restoration.</p></div>
+<div><span class="n">06</span><h3>Experienced leadership</h3><p>Four senior executives with 16 to 19 years of industry experience, including PMP, CISA and ACFE credentials.</p></div>
+<div><span class="n">07</span><h3>Field capacity nationwide</h3><p>Six field supervisors, each running four teams of four riggers.</p></div>
+<div><span class="n">08</span><h3>Delivery across Nigeria</h3><p>Turnkey sites built from Lagos to Katsina and from Port Harcourt to Yola.</p></div>
+</div></div></section>
+
+<section class="fibre"><div class="wrap two">
+<div><p class="kicker" style="color:var(--cyan)">Fibre-to-the-Home and FTTx</p><h2>Fibre done with engineering discipline.</h2>
+<p style="margin-top:1.2rem;color:#B9CCD4">Fibre work is not trial and error. Our certified team takes estates and enterprises from first survey to a live, documented network.</p></div>
+<ol class="steps"><li><b>Survey</b><span>Route survey, data collection and permitting.</span></li><li><b>Design</b><span>Network design, loss budget analysis and AutoCAD drawings.</span></li><li><b>Build</b><span>Civil works, cable placement, splicing and termination.</span></li><li><b>Maintain</b><span>Testing, fault repair and emergency restoration.</span></li></ol>
+</div></section>
+
+<section style="background:#F9FAFC"><div class="wrap">
+<p class="kicker">Trusted by</p>
+<h2>Operators, vendors and banks rely on us.</h2>
+<div class="marq" aria-label="Clients and partners"><div class="mtrack"><span>Globacom</span><span>Airtel</span><span>EMTS (Etisalat)</span><span>Huawei</span><span>Nokia Siemens Networks</span><span>Alcatel-Lucent</span><span>Nera Networks</span><span>First Bank</span><span>UBA</span><span class="d" aria-hidden="true">Globacom</span><span class="d" aria-hidden="true">Airtel</span><span class="d" aria-hidden="true">EMTS (Etisalat)</span><span class="d" aria-hidden="true">Huawei</span><span class="d" aria-hidden="true">Nokia Siemens Networks</span><span class="d" aria-hidden="true">Alcatel-Lucent</span><span class="d" aria-hidden="true">Nera Networks</span><span class="d" aria-hidden="true">First Bank</span><span class="d" aria-hidden="true">UBA</span></div></div>
+</div></section>
+<div class="cta"><div class="wrap"><h2>Planning a network build or upgrade?</h2><a class="btn" href="#contact">Request a Quote</a></div></div>
+</div>
+
+<!-- ============ PAGE 2: COMPANY ============ -->
+<div class="view" id="v-company">
+<div class="pagehead"><div class="wrap"><h1>A Lagos engineering firm that works on the whole network.</h1><p>Design, engineering, implementation, and operation and maintenance of telecommunications transmission networks.</p></div></div>
+
+<section><div class="wrap split">
+<div><p class="kicker">About us</p><h2>Who we are</h2>
+<p style="margin-top:1.2rem">Netscope Concepts Nigeria Limited was established to solve the practical challenges of GSM and transmission networks with cost-effective design, construction, planning, installation and project front-end services across civil, electrical, mechanical and project management work.</p>
+<p>We serve GSM and CDMA operators, government and oil and gas clients. The team is made up of experienced professionals whose combined experience spans more than 16 years, with structures built for efficient time and project management.</p>
+<div class="chips"><span>Harris Stratex</span><span>NERA</span><span>Alcatel-Lucent</span><span>Ericsson</span><span>Huawei</span><span>Nokia Siemens</span></div>
+</div>
+<div><h3 style="margin-bottom:.8rem">How we deliver</h3>
+<ul class="ticks"><li>Financial resources applied up front, so projects do not stall</li><li>The right materials and technology for each job</li><li>Senior technical and managerial manpower on every project</li><li>A multi-disciplinary organisation built for effective delivery</li><li>Environmentally friendly solutions, completed to deadline</li></ul>
+<div class="ph"><img src="picture/team-photo.jpg" alt="The Netscope team" onerror="this.remove()" onload="this.parentNode.classList.add('has')">Photo slot: team or site photo</div></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<p class="kicker">Our commitments</p><h2>What we bring to every project.</h2>
+<div class="commit"><div><h3>Client-first attitude</h3><p>Every engagement starts from what the client needs, delivered the first time.</p></div><div><h3>Exceeding expectations</h3><p>Cost-effective solutions, the right resources and on-time delivery.</p></div><div><h3>Honesty and professionalism</h3><p>Transparent dealings and real value for every client we serve.</p></div><div><h3>Effective project management</h3><p>A multi-disciplinary organisation built for efficient time and project management.</p></div></div>
+<div class="vm"><div><h3>Our vision</h3><p style="margin-top:.7rem">To be the best telecommunication service support company in Nigeria and Africa, offering solutions that meet customers’ demand the first time.</p></div>
+<div><h3>Our mission</h3><p style="margin-top:.7rem">To provide reliable, efficient and flexible telecommunication services, with emphasis on innovation, technology and manpower development, so that customer expectations are met with excellence.</p></div></div>
+<h3 style="margin-bottom:1rem">The FIRST principle</h3>
+<div class="first"><div><b>F</b><span>Flexibility</span></div><div><b>I</b><span>Innovation</span></div><div><b>R</b><span>Reliability</span></div><div><b>S</b><span>Speed</span></div><div><b>T</b><span>Transparency</span></div></div>
+
+</div></section>
+
+<section style="background:#F9FAFC"><div class="wrap">
+<p class="kicker">Track record</p><h2>Selected projects</h2>
+<div class="scroll"><table class="tbl" style="margin-top:2rem"><caption>Network projects</caption><thead><tr><th>Client</th><th>Project</th></tr></thead><tbody>
+<tr><td>Huawei Corporation</td><td>Etisalat and Globacom expansion (South West, South South, South East, North East)</td></tr>
+<tr><td>Nera Microwave Nig. Ltd (Reltel)</td><td>Abuja and Port Harcourt 4+0 SDH backbones; Lagos and Port Harcourt PDH access</td></tr>
+<tr><td>Globacom</td><td>Northern access expansion; Abuja to Kano SDH backbone; South West and Kano backbone maintenance</td></tr>
+<tr><td>Alcatel-Lucent (EMTS)</td><td>South West, Lagos and Ibadan access network, EMTS Phases 1 and 2</td></tr>
+<tr><td>Nokia Siemens Networks</td><td>Network material supplies and installations on MTN and Etisalat projects</td></tr>
+<tr><td>First Bank Plc</td><td>Microwave installation and data cabling</td></tr></tbody></table></div>
+<div class="scroll"><table class="tbl"><caption>Turnkey GSM site builds (selection)</caption><thead><tr><th>Site</th><th>Tower</th><th>Client / Vendor</th></tr></thead><tbody>
+<tr><td>Zango and Fago, Katsina; Kazaure, Jigawa</td><td>60 m</td><td>Celtel and Airtel / Harris Stratex</td></tr>
+<tr><td>Afin Akoko, Ondo State</td><td>70 m</td><td>Airtel / Harris Stratex</td></tr>
+<tr><td>Aba, Afikpo, Ajaili, Ozobulu, Nnewi, Yola, Minna</td><td>Various</td><td>Airtel / Harris Stratex</td></tr>
+<tr><td>Ughelli BSC; Issele Ukwu; Ozoro</td><td>70 m</td><td>EMTS / Alcatel-Lucent</td></tr>
+<tr><td>Ore, Oyo, Ijebu-Ode, Ibadan, Ondo, Okitipupa, Badagry</td><td>60 m</td><td>EMTS / Alcatel-Lucent</td></tr>
+<tr><td>Akute, Epe, Akure</td><td>45 m</td><td>EMTS / Alcatel-Lucent</td></tr></tbody></table></div>
+</div></section>
+
+<section class="fibre"><div class="wrap two">
+<div><p class="kicker" style="color:var(--cyan)">Health, safety and environment</p><h2>Safe work is part of the build.</h2>
+<p style="margin-top:1.2rem;color:#B9CCD4">Our policy is zero harm: no injuries, no illness and no damage to property or the environment. Hazards are identified and controlled before work begins.</p></div>
+<ul class="ticks" style="margin:0"><li><b>Working at height:</b> certified climbers only, full-body harness with double lanyard, inspection tags and a rescue plan.</li><li><b>Excavation and trenching:</b> utilities located before digging, with barricades and signs in place.</li><li><b>Road work:</b> cones, signs, high-visibility vests and permitted work zones.</li><li><b>Power lines:</b> safe distances kept, and no work near live lines without clearance.</li></ul>
+</div></section>
+
+<section style="background:#F9FAFC"><div class="wrap">
+<p class="kicker">Leadership</p><h2>The people running your project.</h2>
+<div class="team">
+<div class="person"><div class="av"><img src="picture/team1.jpg" alt="Akinlabi Taofeek Mobolaji" width="88" height="88" onerror="this.remove()">TA</div><div><h3>Akinlabi Taofeek Mobolaji</h3><em>Managing Director / CEO</em><p>BSc, PMP. Over 19 years across fibre optics, microwave, LAN/WAN, GSM solutions and programme management; formerly Project Manager and Field Manager.</p></div></div>
+<div class="person"><div class="av"><img src="picture/team2.jpg" alt="Nauzo" width="88" height="88" onerror="this.remove()">N</div><div><h3>Nauzo</h3><em>Chief Technical Officer</em><p>Specialist degree and M.Sc. in multi-channel telecommunication engineering (St. Petersburg). Previously GSM BSS Manager at Celtel Nigeria.</p></div></div>
+<div class="person"><div class="av"><img src="picture/team3.jpg" alt="Niyi Akere" width="88" height="88" onerror="this.remove()">NA</div><div><h3>Niyi Akere</h3><em>Chief Operating Officer</em><p>B.Tech Computer Science, CISA, ACFE. Over 16 years in systems audit and ICT project delivery, including work for the NCC.</p></div></div>
+<div class="person"><div class="av"><img src="picture/team4.jpg" alt="Akinade Adetunji" width="88" height="88" onerror="this.remove()">AA</div><div><h3>Akinade Adetunji</h3><em>Chief Marketing Officer</em><p>BSc, FNIM. Over 16 years in VSAT, LAN/WAN and microwave deployment, plus construction and solar power projects.</p></div></div>
+</div>
+<p style="margin-top:2rem"><b>Field capacity:</b> six field engineers and supervisors, each leading four teams of four riggers.</p>
+</div></section>
+</div>
+
+<!-- ============ CONTACT (shared) ============ -->
+<section class="contact" id="contact"><div class="wrap">
+<p class="kicker">Get in touch</p><h2>Tell us about your project.</h2><p style="margin-top:1rem">Have a site, link or network project in mind? Tell us what you need and our team will get back to you.</p>
+<div class="two">
+<dl><dt>Office</dt><dd>10 Abiodun Shobajo Street, off Lateef Jakande Road, Agidingbi, Ikeja, Lagos</dd>
+<dt>Phone</dt><dd><a href="tel:+2348187709677">0818 770 9677</a>, <a href="tel:+2348052214491">0805 221 4491</a></dd>
+<dt>Email</dt><dd><a href="mailto:info@netscopeconcepts.com">info@netscopeconcepts.com</a><br><a href="mailto:bolaji.akinlabi@netscopeconcepts.com">bolaji.akinlabi@netscopeconcepts.com</a></dd>
+<dt>Directions</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=10+Abiodun+Shobajo+Street+Agidingbi+Ikeja+Lagos" target="_blank" rel="noopener">Open in Google Maps</a></dd></dl>
+<form id="qf">
+<div class="row"><label>Name<input name="n" required autocomplete="name"></label><label>Company<input name="c" autocomplete="organization"></label></div>
+<div class="row"><label>Email<input type="email" name="e" required autocomplete="email"></label><label>Phone<input type="tel" name="p" autocomplete="tel"></label></div>
+<label>Service needed<select name="s"><option>Network Design &amp; Engineering</option><option>Turnkey Site Build</option><option>Fibre Optics / FTTH</option><option>Site Maintenance &amp; Power</option><option>Procurement &amp; Project Management</option><option>Microwave, BTS &amp; Wireless</option><option>Other</option></select></label>
+<label>Subject<input name="b" placeholder="How can we help?"></label>
+<label>Project details<textarea name="m" required></textarea></label>
+<button class="btn" type="submit">Send Request</button>
+<p class="note">This opens your email app with the request ready to send.</p>
+</form></div></div></section>
+</main>
+<footer>
+<div class="wrap foot">
+<div><svg class="lg lgf" viewBox="-10 -1 404.73 105" role="img" aria-label="Netscope Concepts Nigeria Limited"><use href="#lg"/></svg><p style="font-size:.9rem;margin:0">Design, engineering, implementation, and operation and maintenance of telecommunications networks.</p></div>
+<div><h4>Pages</h4><ul><li><a href="#home">Home</a></li><li><a href="#company">Company</a></li><li><a href="#contact">Request a Quote</a></li></ul></div>
+<div><h4>Services</h4><ul><li>Network Design &amp; Engineering</li><li>Turnkey Site Build</li><li>Fibre Optics and FTTH</li><li>Site Maintenance &amp; Power</li><li>Microwave, BTS &amp; Wireless</li></ul></div>
+<div><h4>Contact</h4><ul><li>10 Abiodun Shobajo Street, Agidingbi, Ikeja, Lagos</li><li><a href="tel:+2348187709677">0818 770 9677</a></li><li><a href="mailto:info@netscopeconcepts.com">info@netscopeconcepts.com</a></li></ul></div>
+</div>
+<div class="wrap sub"><span>© 2026 Netscope Concepts Nigeria Limited. All rights reserved.</span><span class="by">Website designed by <img src="data:image/jpeg;base64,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" alt="Zion Netcom Solutions Limited" height="34"></span></div>
+</footer>
+
+<script>
+(function(){
+var L=function(y){return 150+(440-y)/380*22},R=function(y){return 210-(440-y)/380*22},h='';
+for(var i=0;i<10;i++){var y0=440-i*38,y1=y0-38,c=i%2?'#E8EEF8':'#E0702E';
+h+='<line x1="'+L(y0)+'" y1="'+y0+'" x2="'+L(y1)+'" y2="'+y1+'" stroke="'+c+'" stroke-width="5"/><line x1="'+R(y0)+'" y1="'+y0+'" x2="'+R(y1)+'" y2="'+y1+'" stroke="'+c+'" stroke-width="5"/>'+
+'<line x1="'+L(y0)+'" y1="'+y0+'" x2="'+R(y1)+'" y2="'+y1+'" stroke="#6F84AA" stroke-width="1.5"/><line x1="'+R(y0)+'" y1="'+y0+'" x2="'+L(y1)+'" y2="'+y1+'" stroke="#6F84AA" stroke-width="1.5"/><line x1="'+L(y1)+'" y1="'+y1+'" x2="'+R(y1)+'" y2="'+y1+'" stroke="#6F84AA" stroke-width="2"/>';}
+[[150,-1],[240,1],[300,-1]].forEach(function(d){var x=d[1]<0?L(d[0])-16:R(d[0])+16;h+='<line x1="'+(d[1]<0?L(d[0]):R(d[0]))+'" y1="'+d[0]+'" x2="'+x+'" y2="'+d[0]+'" stroke="#6F84AA" stroke-width="3"/><ellipse cx="'+(x+d[1]*4)+'" cy="'+d[0]+'" rx="7" ry="20" fill="#102D57" stroke="#F0914A" stroke-width="2.5" class="dish"/>';});
+document.getElementById('lat').innerHTML=h;
+var T={home:'Netscope Concepts Nigeria Limited | Telecom Engineering & Fibre Infrastructure',company:'Company | Netscope Concepts Nigeria Limited'};
+function route(){var n=(location.hash||'#home').slice(1),v=n==='company'||n==='contact'?'company':'home';
+document.querySelectorAll('.view').forEach(function(e){e.classList.toggle('on',e.id==='v-'+v)});
+document.querySelectorAll('nav a[data-v]').forEach(function(a){a.classList.toggle('act',a.dataset.v===v)});
+document.title=T[v];
+if(n==='contact'){var c=document.getElementById('contact');setTimeout(function(){c.scrollIntoView()},0)}else{window.scrollTo(0,0)}}
+window.addEventListener('hashchange',route);route();
+document.getElementById('qf').addEventListener('submit',function(e){e.preventDefault();var f=e.target,g=function(k){return f.elements[k].value},
+b='Name: '+g('n')+'\nCompany: '+g('c')+'\nPhone: '+g('p')+'\nEmail: '+g('e')+'\nService: '+g('s')+'\n\n'+g('m');
+f.querySelector('.note').textContent='Your email app should now open. If it does not, write to info@netscopeconcepts.com.';location.href='mailto:info@netscopeconcepts.com?subject='+encodeURIComponent(g('b')||'Quote request: '+g('s'))+'&body='+encodeURIComponent(b)});
+})();
+</script>
+</body>
+</html>
