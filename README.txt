@@ -29,11 +29,10 @@ THE TWO PAGES
 
 THINGS TO KNOW
   - Fonts load from Google Fonts, so the visitor needs internet access (normal).
-  - The quote form opens the visitor's email app addressed to
-    info@netscopeconcepts.com. To change the address, open index.html in a text
-    editor and search for info@netscopeconcepts.com (appears a few times).
-    For direct delivery with no email app, connect the form to a form service
-    such as Formspree or Netlify Forms.
+  - The quote form is sent through Formspree. In index.html, search for
+    YOUR_FORM_ID and replace it with the ID from your Formspree dashboard
+    (the part after /f/ in the form endpoint). Requests are emailed to the
+    address you register on Formspree.
   - Phone numbers, address and text can be edited the same way in any text editor.
 
 STILL TO ADD (planned)

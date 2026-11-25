@@ -364,14 +364,15 @@ html,body{background:#fff;color-scheme:light}
 <dt>Phone</dt><dd><a href="tel:+2348187709677">0818 770 9677</a>, <a href="tel:+2348052214491">0805 221 4491</a></dd>
 <dt>Email</dt><dd><a href="mailto:info@netscopeconcepts.com">info@netscopeconcepts.com</a><br><a href="mailto:bolaji.akinlabi@netscopeconcepts.com">bolaji.akinlabi@netscopeconcepts.com</a></dd>
 <dt>Directions</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=10+Abiodun+Shobajo+Street+Agidingbi+Ikeja+Lagos" target="_blank" rel="noopener">Open in Google Maps</a></dd></dl>
-<form id="qf">
-<div class="row"><label>Name<input name="n" required autocomplete="name"></label><label>Company<input name="c" autocomplete="organization"></label></div>
-<div class="row"><label>Email<input type="email" name="e" required autocomplete="email"></label><label>Phone<input type="tel" name="p" autocomplete="tel"></label></div>
-<label>Service needed<select name="s"><option>Network Design &amp; Engineering</option><option>Turnkey Site Build</option><option>Fibre Optics / FTTH</option><option>Site Maintenance &amp; Power</option><option>Procurement &amp; Project Management</option><option>Microwave, BTS &amp; Wireless</option><option>Other</option></select></label>
-<label>Subject<input name="b" placeholder="How can we help?"></label>
-<label>Project details<textarea name="m" required></textarea></label>
+<form id="qf" action="https://formspree.io/f/moedrloz" method="POST">
+<div class="row"><label>Name<input name="name" required autocomplete="name"></label><label>Company<input name="company" autocomplete="organization"></label></div>
+<div class="row"><label>Email<input type="email" name="email" required autocomplete="email"></label><label>Phone<input type="tel" name="phone" autocomplete="tel"></label></div>
+<label>Service needed<select name="service"><option>Network Design &amp; Engineering</option><option>Turnkey Site Build</option><option>Fibre Optics / FTTH</option><option>Site Maintenance &amp; Power</option><option>Procurement &amp; Project Management</option><option>Microwave, BTS &amp; Wireless</option><option>Other</option></select></label>
+<label>Subject<input name="subject" placeholder="How can we help?"></label>
+<label>Project details<textarea name="message" required></textarea></label>
+<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
 <button class="btn" type="submit">Send Request</button>
-<p class="note">This opens your email app with the request ready to send.</p>
+<p class="note" id="qf-status" role="status" aria-live="polite">We reply to every request, usually within one business day.</p>
 </form></div></div></section>
 </main>
 <footer>
@@ -399,9 +400,17 @@ document.querySelectorAll('nav a[data-v]').forEach(function(a){a.classList.toggl
 document.title=T[v];
 if(n==='contact'){var c=document.getElementById('contact');setTimeout(function(){c.scrollIntoView()},0)}else{window.scrollTo(0,0)}}
 window.addEventListener('hashchange',route);route();
-document.getElementById('qf').addEventListener('submit',function(e){e.preventDefault();var f=e.target,g=function(k){return f.elements[k].value},
-b='Name: '+g('n')+'\nCompany: '+g('c')+'\nPhone: '+g('p')+'\nEmail: '+g('e')+'\nService: '+g('s')+'\n\n'+g('m');
-f.querySelector('.note').textContent='Your email app should now open. If it does not, write to info@netscopeconcepts.com.';location.href='mailto:info@netscopeconcepts.com?subject='+encodeURIComponent(g('b')||'Quote request: '+g('s'))+'&body='+encodeURIComponent(b)});
+var qf=document.getElementById('qf'),qs=document.getElementById('qf-status'),qb=qf.querySelector('button[type=submit]');
+qf.addEventListener('submit',function(e){e.preventDefault();
+var d=new FormData(qf);
+if(!d.get('subject')||!String(d.get('subject')).trim()){d.set('subject','Quote request: '+d.get('service'))}
+d.set('_subject',d.get('subject'));
+qb.disabled=true;qb.textContent='Sending...';qs.style.color='';qs.textContent='';
+fetch(qf.action,{method:'POST',body:d,headers:{'Accept':'application/json'}}).then(function(r){
+return r.json().catch(function(){return {}}).then(function(j){if(r.ok){qf.reset();qs.style.color='#7FD99A';qs.textContent='Thank you. Your request has been sent and our team will get back to you shortly.'}
+else{throw new Error((j.errors&&j.errors.map(function(x){return x.message}).join(', '))||'Request failed')}})
+}).catch(function(){qs.style.color='#FFB4A8';qs.textContent='Sorry, your request could not be sent. Please try again or write to info@netscopeconcepts.com.'}).then(function(){qb.disabled=false;qb.textContent='Send Request'});
+});
 })();
 </script>
 </body>
